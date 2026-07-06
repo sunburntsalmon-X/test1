@@ -1,0 +1,8 @@
+{
+  "name": "AI辅助调解平台",
+  "description": "为人民调解提供智能化辅助工具，核心驱动“AI心理疏导+AI法律引导”",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
